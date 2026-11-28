@@ -1,0 +1,55 @@
+# TITLE: This is the title of your article. It must be less than 30 characters.
+title: "Unsung Heroes of Science"
+# SLUG: The slug of the article is generated off of the title. It should be all lowercase, and "-" instead of whitespace.
+slug: "unsung-heroes-of-science"
+
+# CONTENT TYPE: Either "article" or "slideshow"
+contentType: "article"
+
+# AUTHOR: Please write the author name, as they appear in the members page
+author:
+  name: "Omar Shaik"
+
+# PUBLISHED: When the article is published to the site
+published: "2026-11-30"
+# UPDATED: When the article was last updated
+updated: "2026-11-30"
+
+# CATEGORY: It can either be...
+#   - "Biology"
+#   - "Chemistry"
+#   - "Physics"
+#   - "Computer Science & Engineering"
+#   - "Mathematics & Statistics"
+#   - "Environmental Science"
+#   - "Astronomy"
+category: "Other"
+# TYPE: It can either be...
+#   - "Informative"
+#   - "Current Events"
+#   - "Explainer"
+#   - "Experiment"
+#   - "History"
+#   - "Opinion"
+# Application
+type: "Informative"
+
+# TAGS: At most five
+tags:
+  - "History"
+  - "co-discoveries"
+  - "credit"
+  - "phenomenon"
+
+# DESCRIPTION: Super short summary and at most 1 sentence
+description: "This article goes over a couple extremely influential scientists who you may not have heard of."
+
+# STATUS: It can either be...
+#   - "Brainstorming"
+#   - "Drafting"
+#   - "Reviewing"
+#   - "Finalizing"
+#   - "Editing"
+#   - "Coverting"
+#   - "Published"
+status: "published"
