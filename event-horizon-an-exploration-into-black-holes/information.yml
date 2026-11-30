@@ -1,0 +1,61 @@
+# TITLE: This is the title of your article. It must be less than 30 characters.
+title: "Event Horizon: An Exploration into Black Holes"
+# SLUG: The slug of the article is generated off of the title. It should be all lowercase, and "-" instead of whitespace.
+slug: "event-horizon-an-exploration-into-black-holes"
+
+# CONTENT TYPE: Either "article" or "slideshow"
+contentType: "article"
+
+# AUTHOR: Please write the author name, as they appear in the members page
+author:
+  name: "Ayaansh Jain"
+
+# PUBLISHED: When the article is published to the site
+published: "2026-11-30"
+# UPDATED: When the article was last updated
+updated: "2026-11-30"
+
+# CATEGORY: It can either be...
+#   - "Biology"
+#   - "Chemistry"
+#   - "Physics"
+#   - "Computer Science & Engineering"
+#   - "Mathematics & Statistics"
+#   - "Environmental Science"
+#   - "Astronomy"
+category: "Astronomy"
+# TYPE: It can either be...
+#   - "Informative"
+#   - "Current Events"
+#   - "Explainer"
+#   - "Experiment"
+#   - "History"
+#   - "Opinion"
+# Application
+type: "Explainer"
+
+# TAGS: At most five
+tags:
+  - "Black holes"
+  - "astrophysics"
+  - "stars"
+  - "space"
+
+# DESCRIPTION: Super short summary and at most 1 sentence
+description: "An overview of the creation and effects of black holes"
+
+# STATUS: It can either be...
+#   - "Brainstorming"
+#   - "Drafting"
+#   - "Reviewing"
+#   - "Finalizing"
+#   - "Editing"
+#   - "Coverting"
+#   - "Published"
+status: "published"
+
+age:
+  - 9
+  - 10
+  - 11
+  - 12

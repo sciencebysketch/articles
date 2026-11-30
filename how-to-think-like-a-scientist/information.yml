@@ -20,3 +20,11 @@ tags:
 description: "Discover how to think like a scientist by developing curiosity, sharpening your observational skills, and applying the scientific method to everyday questions and challenges."
 
 status: "published"
+
+age:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
